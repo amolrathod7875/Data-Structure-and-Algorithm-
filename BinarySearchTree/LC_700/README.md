@@ -82,7 +82,7 @@ Output: null
 Run tests from the repository root:
 
 ```bash
-PYTHONPATH=. python BinaryTree/LC_700/test.py
+PYTHONPATH=. python BinarySearchTree/LC_700/test.py
 ```
 
 Expected output:
@@ -108,7 +108,7 @@ All LC_700 tests passed.
 ## File Structure
 
 ```
-BinaryTree/
+BinarySearchTree/
 └── LC_700/
     ├── code.py    # TreeNode and Solution implementation
     ├── test.py    # Unit tests

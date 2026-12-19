@@ -1,4 +1,4 @@
-from BinaryTree.LC_700.code import Solution, TreeNode
+from BinarySearchTree.LC_700.code import Solution, TreeNode
 
 
 def build_tree(values):

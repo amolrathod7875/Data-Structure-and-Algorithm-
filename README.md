@@ -24,6 +24,7 @@ problem (or a self-contained data-structure implementation):
 | --- | --- |
 | `Array` | Array manipulation problems |
 | `BinaryTree` | Binary tree problems & basics |
+| `BinarySearchTree` | Binary search tree basics & problems |
 | `Doubly_Linked_List` | Doubly linked list design & basics |
 | `Hash_Map` | Hash map / hashing problems |
 | `Heaps` | Heap (min/max) problems & basics |
